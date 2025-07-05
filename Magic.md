@@ -5,7 +5,7 @@ There is 6 schools of magic:
 * **Enchantment**, the school of alteration and illusion
 * **Conjuration**, the school of invocation and transmutation
 
-Each spell have a **level** can then improve to higher **ranks**.\
+Each spell have a **level** can then improve to higher **ranks**.
 
 To learn spell you need to improve the dedicated skill:\
 `*....: Learn a new level 1 spell`\
@@ -18,6 +18,8 @@ Each spell also belongs to a spell list (Arcane, Divine or Nature) and you are r
 * Arcane: Fighter, Thief, Bard and Mage
 * Divine: Cleric and Paladin
 * Nature: Druid and Ranger
+
+### Spells list
 
 |Lvl\School  |       Evocation       |      Enchantment      |       Divination      |       Abjuration      |      Conjuration      |
 |------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|
