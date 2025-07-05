@@ -1,3 +1,5 @@
+### Introduction
+
 There is 6 schools of magic:
 * **Abjuration**, the school of protection
 * **Evocation**, the school of healing and destruction
@@ -18,6 +20,18 @@ Each spell also belongs to a spell list (Arcane, Divine or Nature) and you are r
 * Arcane: Fighter, Thief, Bard and Mage
 * Divine: Cleric and Paladin
 * Nature: Druid and Ranger
+
+### Cast a spell
+
+To cast a spell, press **M** to access the magic menu, select the spell and press **Enter**, if needed you then need to select a direction or a target.
+
+In the case of an offensive spell the targets will perform a save roll:\
+`D6 + WIL/PHY mod >= Your spell DC`\
+There are two types of saves:
+* Physics or PHY, to avoid physical or elemental attacks
+* Willpower or WIL, to avoid attacks affecting your mind
+
+If the save is a success the target suffers only half damages and no status is applied.
 
 ### Spells list
 
